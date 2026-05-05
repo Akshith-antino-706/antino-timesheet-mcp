@@ -1,0 +1,32 @@
+{
+  "name": "antino-timesheet-vscode",
+  "displayName": "Antino Timesheet",
+  "description": "Fill your Antino timesheet without leaving your editor.",
+  "version": "0.1.0",
+  "publisher": "antino",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "antino.login", "title": "Antino: Login (paste bearer token)" },
+      { "command": "antino.whoami", "title": "Antino: Show current user" },
+      { "command": "antino.setProject", "title": "Antino: Set project for this workspace" },
+      { "command": "antino.logEntry", "title": "Antino: Log timesheet entry…" },
+      { "command": "antino.quickLogToday", "title": "Antino: Quick-log entry for today" }
+    ]
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "vscode:prepublish": "npm run build"
+  },
+  "dependencies": {
+    "@antino/timesheet-core": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.0"
+  }
+}

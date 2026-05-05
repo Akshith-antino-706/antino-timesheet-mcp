@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.vsix
+*.tgz
+.DS_Store
+.env
+.env.local
+package-lock.json.bak
+
+# editor
+.vscode/
+.idea/
+
+# do not commit any local config (would leak tokens)
+.antino/

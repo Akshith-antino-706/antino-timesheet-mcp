@@ -1,0 +1,16 @@
+{
+  "name": "antino-timesheet-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/core",
+    "packages/mcp",
+    "packages/vscode-extension"
+  ],
+  "scripts": {
+    "build": "npm run build -w @antino/timesheet-core && npm run build -w antino-timesheet-mcp && npm run build -w antino-timesheet-vscode",
+    "build:core": "npm run build -w @antino/timesheet-core",
+    "build:mcp": "npm run build -w antino-timesheet-mcp",
+    "build:vscode": "npm run build -w antino-timesheet-vscode"
+  }
+}

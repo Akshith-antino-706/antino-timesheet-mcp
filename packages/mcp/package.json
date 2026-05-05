@@ -1,0 +1,34 @@
+{
+  "name": "antino-timesheet-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that fills your Antino timesheet from Claude Code, Cursor, or any MCP-aware client.",
+  "license": "MIT",
+  "bin": {
+    "antino-timesheet-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": ["dist", "README.md"],
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "claude-code", "cursor", "timesheet", "antino"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Akshith-antino-706/antino-timesheet-mcp.git",
+    "directory": "packages/mcp"
+  },
+  "homepage": "https://github.com/Akshith-antino-706/antino-timesheet-mcp#readme",
+  "bugs": "https://github.com/Akshith-antino-706/antino-timesheet-mcp/issues",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "node build.mjs",
+    "prepublishOnly": "npm run typecheck && npm run build",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "@antino/timesheet-core": "*",
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@types/node": "^20.11.0",
+    "esbuild": "^0.23.0",
+    "typescript": "^5.4.0",
+    "zod": "^3.23.8"
+  }
+}
